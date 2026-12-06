@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChangeRequests.Api/ChangeRequests.Api.csproj" />
+    <Project Path="src/ChangeRequests.Client/ChangeRequests.Client.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ChangeRequests.Tests/ChangeRequests.Tests.csproj" />
+  </Folder>
+</Solution>
