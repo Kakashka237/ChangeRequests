@@ -69,10 +69,9 @@ sealed class MainForm : Form
         var buttons = new FlowLayoutPanel
         {
             Dock = DockStyle.Bottom,
-            Height = 52,
+            Height = 108,
             Padding = new Padding(8, 6, 8, 6),
-            WrapContents = false,
-            AutoScroll = true
+            WrapContents = true
         };
         buttons.Controls.Add(Action("Обновить", Reload));
         buttons.Controls.Add(Action("Создать", CreateTicket));
@@ -414,6 +413,7 @@ sealed class MainForm : Form
             Overdue = ticket.IsOverdue;
         }
 
+        [System.ComponentModel.Browsable(false)]
         public Ticket Source { get; }
         public int Id { get; }
         public string Номер { get; }
