@@ -130,6 +130,7 @@ sealed class NoticeForm : Form
             Прочитано = notice.IsRead;
         }
 
+        [System.ComponentModel.Browsable(false)]
         public long Id { get; }
         public string Время { get; }
         public string Заявка { get; }

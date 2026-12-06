@@ -247,7 +247,7 @@ sealed class MainForm : Form
         var rows = await _api.GetReport();
         GridDialog.Show(this, "Отчёт по срокам исполнения", rows.Select(row => new
         {
-            row.Number,
+            Номер = row.Number,
             Название = row.Title,
             Приложение = row.ApplicationName,
             Статус = row.StatusName,
